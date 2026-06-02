@@ -19,7 +19,7 @@ dependencies:
   firebase_core: ^4.9.0
   firebase_auth: ^6.5.1
   google_sign_in: ^6.3.0
-  cloud_firestore: ^6.4.1
+  cloud_firestore: ^6.5.0
 
   # Local Storage & Offline Cache
   hive: ^2.2.3
